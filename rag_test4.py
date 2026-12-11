@@ -112,7 +112,7 @@ def main():
         page_icon="📚"
     )
 
-    st.title("📚 RAG_test4 - Remote Chat")
+    st.title("RAG_test4 Q/A Chat📚")
 
 
     # 세션 상태 초기화
