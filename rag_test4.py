@@ -112,7 +112,14 @@ def main():
         page_icon="📚"
     )
 
-    st.title("RAG_test4 Q/A Chat📚")
+    st.markdown(
+    """
+    <h1 style="font-style: italic; font-weight: bold;">
+        RAG_test4 <span style="color: #FF2020;">Q/A Chat</span> 📚
+    </h1>
+    """,
+    unsafe_allow_html=True
+)
 
 
     # 세션 상태 초기화
